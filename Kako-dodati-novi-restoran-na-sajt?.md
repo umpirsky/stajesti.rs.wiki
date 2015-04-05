@@ -1,5 +1,3 @@
-# Kako dodati novi restoran na sajt?
-
 Postoji više načina:
 
 1. Slanjem informacija i slika menija meilom.
