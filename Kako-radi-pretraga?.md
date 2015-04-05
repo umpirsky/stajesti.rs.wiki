@@ -1,0 +1,1 @@
+U json fajlu [app/data/restaurants.json](https://github.com/umpirsky/stajesti.rs/blob/master/app/data/restaurants.json) se čuvaju podaci o restoranima. Ti podaci se pretražuju na klijentskoj strani, a za što relevantnije prikazivanje važno je polje `tags`.
