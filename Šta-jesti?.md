@@ -1,1 +1,1 @@
-Welcome to the stajesti.rs wiki!
+Projekat koji daje odgovor na večito pitanje.
