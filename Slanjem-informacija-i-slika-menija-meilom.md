@@ -1,1 +1,1 @@
-Na adresu umpirsky@gmail.com poslati meil sa imenom restorana, slikom logotipa i slikama menija.
+Na adresu umpirsky@gmail.com poslati meil sa imenom restorana, slikom logotipa i [slikama](https://github.com/umpirsky/stajesti.rs/wiki/Dimenzije-slika) menija.
