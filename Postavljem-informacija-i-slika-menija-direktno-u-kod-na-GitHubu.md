@@ -30,3 +30,5 @@ Sliku logotipa restorana sačuvati na lokaciji `app/images/restaurant/ime-restor
 (ona koju ste naveli u [app/data/restaurants.json](https://github.com/umpirsky/stajesti.rs/blob/master/app/data/restaurants.json)).
 
 Slike menija sačuvati na lokacijama `app/images/menu/ime-restorana/1.jpg`, `app/images/menu/ime-restorana/2.jpg`, `app/images/menu/ime-restorana/3.jpg`...(ona koju ste naveli u `app/data/<ime-restorana>.json`).
+
+Na kraju samo trebe poslati novi [_pull request_](https://help.github.com/articles/using-pull-requests/).
