@@ -1,0 +1,1 @@
+Na [github.com/umpirsky/stajesti.rs](https://github.com/umpirsky/stajesti.rs/issues/new) poslati podatke: ime restorana, sliku logotipa i slike menija.
