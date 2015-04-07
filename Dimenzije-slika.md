@@ -2,7 +2,7 @@
 
 Slika logotipa može biti u bilo kom formatu, a njene dimenzije bi trebalo da budu 200X200 piksela. Primere slika logotipa možete naći na [app/images/restaurant](https://github.com/umpirsky/stajesti.rs/tree/master/app/images/restaurant).
 
-![](http://stajesti.rs/images/logo/dva-puta-dva.jpg)
+![](http://stajesti.rs/images/restaurant/dva-puta-dva.jpg)
 
 ### Slike menija
 
