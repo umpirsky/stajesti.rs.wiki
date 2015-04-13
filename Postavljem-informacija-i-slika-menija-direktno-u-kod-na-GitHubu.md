@@ -17,6 +17,10 @@ Kreirati novi json fajl `app/data/<ime-restorana>.json` sledeće sadržine:
 {
     "name": "Ime restorana",
     "logo": "images/restaurant/ime-restorana.png",
+    "phone": "Broj telefona",
+    "delivery": true (ukoliko je restoran otvoren za dostavu) ili false ukoliko nije,
+    "address": "Adresa",
+    "url": "Link do sajta, fejsbuk stranice ili tviter naloga",
     "images": [
         "images/menu/ime-restorana/1.jpg",
         "images/menu/ime-restorana/2.jpg",
