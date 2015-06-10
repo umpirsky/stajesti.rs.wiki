@@ -8,5 +8,5 @@ Slika logotipa može biti u bilo kom formatu, a njene dimenzije bi trebalo da bu
 
 Slike menija mogu biti u bilo kom formatu, samo je bitno da sve slike budu istih dimenzija. Primere slika menija možete naći na [app/images/menu](https://github.com/umpirsky/stajesti.rs/tree/master/app/images/menu).
 
-![](http://stajesti.rs/images/menu/dva-puta-dva/1.jpg)
-![](http://stajesti.rs/images/menu/dva-puta-dva/2.jpg)
+![](http://stajesti.rs/images/thumbnails-600/menu/dva-puta-dva/1.jpg)
+![](http://stajesti.rs/images/thumbnails-600/menu/dva-puta-dva/2.jpg)
